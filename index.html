@@ -9,18 +9,13 @@
 </head>
 
 <body class="bg-gray-200 flex justify-center items-center h-screen">
-  <div class="bg-white p-8 rounded shadow-md">
-    <h1 class="text-2xl font-bold mb-4">Color Changer</h1>
-    <div class="mb-4">
-      <label for="colorInput" class="block text-gray-700 text-sm font-bold mb-2">Enter Color (hex or name):</label>
-      <input type="text" id="colorInput" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="e.g., #FF0000 or red">
-    </div>
-    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline" type="button" onclick="changeColor()">
-      Change Color
+  <div class="flex flex-col">
+    <button
+      class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline"
+      type="button" id="randomColor" onclick="generateRandomColor()">
+      Generate Random Color
     </button>
-    <button class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline ml-2" type="button" id="randomColor">
-      Random Color
-    </button>
+    <h2 class="font-bold" id="colorName"></h2>
   </div>
   <script src="script.js"></script>
 </body>

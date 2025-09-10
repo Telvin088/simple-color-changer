@@ -1,7 +1,13 @@
-const colorInput = document.getElementById("colorInput")
-const randomColorBtn = document.getElementById("randomColor")
+const colorInput = document.getElementById("colorInput");
+const randomColorBtn = document.getElementById("randomColor");
+const colorName = document.getElementById("colorName");
 
-// create list for random colors
-const colors = ["red", "blue", "green", "pink"]
+// function to get random color from an array
+colors = ["red", "yellow", "green", "purple", "salmon", "pink"];
 
-// add event listener to generate random colors
+const generateRandomColor = () => {
+  let randomColor = colors[Math.floor(Math.random() * colors.length)];
+  document.body.style.backgroundColor = randomColor
+  colorName.textContent = randomColor.toUpperCase()
+};
+
